@@ -28,4 +28,4 @@ fun main () {
     val l2 :Int = 10
     val ans4 =l1%l2
     println("The modules is $ans4 ") 
-}
+}  
